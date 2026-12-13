@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>#061 News Website — Intermediate</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<div class="topbar"><span id="todayLine"></span><span>Sample edition · All stories fictional</span>
+<button id="themeBtn" style="background:transparent;border:1px solid #f2ead9;color:#f2ead9;border-radius:12px;padding:2px 10px;cursor:pointer">Dark mode</button></div>
+<header>
+<svg width="52" height="40" viewBox="0 0 52 40" aria-hidden="true"><rect x="3" y="5" width="38" height="30" rx="3" fill="none" stroke="#b91c1c" stroke-width="3"/><path d="M41 12h6a2 2 0 0 1 2 2v19a3 3 0 0 1-3 3h-5" fill="none" stroke="#b91c1c" stroke-width="3"/><path d="M9 13h26M9 20h26M9 27h16" stroke="currentColor" stroke-width="3"/></svg>
+<h1><span class="num">#061</span> The TOUSI Times</h1>
+<p>News Website — categories, search, full articles &amp; bookmarks</p>
+<span class="badge">Intermediate</span>
+</header>
+<div class="sim">SAMPLE CONTENT — every article on this page is fictional sample text written for this demo. It is not real news.</div>
+<div id="msg" role="alert"></div>
+<nav id="catNav"></nav>
+<main>
+<section>
+<div id="listView">
+<div class="toolbar">
+<input id="search" placeholder="Search sample articles…" aria-label="Search articles">
+<select id="sort"><option value="new">Sort: newest first</option><option value="old">Sort: oldest first</option><option value="read">Sort: most read</option><option value="title">Sort: title A–Z</option></select>
+</div>
+<div class="empty" id="empty" hidden><h2>No sample articles found</h2><p>Try a different search word or category.</p></div>
+<div id="cards"></div>
+</div>
+<article id="articleView" hidden>
+<button class="back" id="backBtn"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-2px"><path d="M20 12H5M11 5l-7 7 7 7"/></svg> Back to front page</button>
+<div id="articleBody"></div>
+</article>
+</section>
+<aside>
+<div class="box"><h3>Most read (sample)</h3><ol id="trending"></ol></div>
+<div class="box"><h3>Your bookmarks</h3><div id="bmList"></div></div>
+<div class="box"><h3>Newsletter (demo)</h3>
+<p style="font-size:13.5px;color:var(--mut);line-height:1.55">Demo signup — your email is stored only in this browser. Nothing is sent.</p>
+<input id="nlEmail" placeholder="you@example.com" aria-label="Email for newsletter">
+<button class="cta" id="nlBtn">Sign up</button>
+<p id="nlState" style="font-size:13.5px"></p></div>
+</aside>
+</main>
+<footer>Built by MITHAIGHAR TOUFIQ</footer>
+<script src="script.js"></script></body></html>
